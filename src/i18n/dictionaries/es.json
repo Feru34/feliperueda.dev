@@ -9,6 +9,7 @@
     "skills": "Habilidades",
     "projects": "Proyectos",
     "education": "Educación",
+    "certifications": "Certificaciones",
     "gallery": "Momentos",
     "contact": "Contacto"
   },
@@ -39,7 +40,7 @@
   "about": {
     "title": "Sobre mí",
     "paragraphs": [
-      "Soy ingeniero de sistemas y computación de la Universidad de los Andes, con experiencia construyendo soluciones cloud de punta a punta en entornos de startup y corporativos de ritmo acelerado.",
+      "Soy ingeniero de sistemas y computación de la Universidad de los Andes —donde hoy curso la Maestría en Arquitecturas de Tecnologías de Información (MATI)—, con experiencia construyendo soluciones cloud de punta a punta en entornos de startup y corporativos de ritmo acelerado.",
       "Me mueve el diseño de sistemas: desde arquitectar plataformas de información desde cero en AWS hasta liderar migraciones críticas de bases de datos sin tiempo de inactividad. Disfruto llevar la IA a problemas reales, como automatizar el análisis de documentos financieros con RAG.",
       "Fuera del teclado me encontrarás descubriendo cafés nuevos, entrenando en el gimnasio o aprendiendo idiomas. Me encantan los musicales —he tomado clases de teatro— y, siendo honesto, la tecnología es tanto mi carrera como mi hobby: siempre estoy explorando lo último."
     ],
@@ -152,10 +153,12 @@
   },
   "education": {
     "title": "Educación & Liderazgo",
-    "degree": "Ingeniería de Sistemas y Computación",
     "university": "Universidad de los Andes",
     "location": "Bogotá",
-    "period": "2020 — 2025",
+    "degrees": [
+      { "name": "Maestría en Arquitecturas de Tecnologías de Información (MATI)", "period": "Ago 2026 — Presente" },
+      { "name": "Ingeniería de Sistemas y Computación", "period": "2020 — 2025" }
+    ],
     "items": [
       {
         "title": "Representante estudiantil",
@@ -174,14 +177,6 @@
         "links": []
       },
       {
-        "title": "Certificación NVIDIA · Anomaly Detection",
-        "description": "Certificado de competencia en «Applications of AI for Anomaly Detection» de NVIDIA, obtenido en la AI WEEK 2026 (octubre de 2026): implementé técnicas de IA para detectar comportamientos atípicos en los datos, en un workshop facilitado por NVIDIA, SoftServe, la Universidad de los Andes y la Escuela de Ingeniería de Antioquia.",
-        "links": [
-          { "label": "Ver certificado", "href": "/assets/docs/certificado-nvidia-anomaly-detection.webp" },
-          { "label": "Publicación en LinkedIn", "href": "https://www.linkedin.com/feed/update/urn:li:activity:7511535060022452224/" }
-        ]
-      },
-      {
         "title": "Platanus Hack 26 · Bogotá",
         "description": "Hackatón de 36 horas con más de 100 participantes de altísimo nivel (agosto de 2026). En un equipo multidisciplinario construimos Moirai, un gemelo digital de salud para el track de Simulaciones, aportando todos en desarrollo, arquitectura, diseño y conceptualización.",
         "links": [
@@ -191,6 +186,28 @@
         ]
       }
     ]
+  },
+  "certifications": {
+    "title": "Certificaciones",
+    "subtitle": "Credenciales verificables",
+    "viewCertificate": "Ver certificado",
+    "verify": "Verificar",
+    "credentialId": "ID de validación",
+    "linkedinPost": "Publicación en LinkedIn",
+    "items": {
+      "awsCloudPractitioner": {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "Octubre de 2026 · vigente hasta octubre de 2029",
+        "description": "Certificación oficial de AWS que valida el dominio de los conceptos de la nube, los servicios principales de AWS, la seguridad y el cumplimiento, y los modelos de precios y soporte."
+      },
+      "nvidiaAnomalyDetection": {
+        "name": "Applications of AI for Anomaly Detection",
+        "issuer": "NVIDIA · Certificate of Competency",
+        "date": "Octubre de 2026",
+        "description": "Obtenido en la AI WEEK 2026: implementé técnicas de IA para detectar comportamientos atípicos en los datos, en un workshop facilitado por NVIDIA, SoftServe, la Universidad de los Andes y la Escuela de Ingeniería de Antioquia."
+      }
+    }
   },
   "gallery": {
     "title": "Momentos",

@@ -9,6 +9,7 @@
     "skills": "Compétences",
     "projects": "Projets",
     "education": "Formation",
+    "certifications": "Certifications",
     "gallery": "Moments",
     "contact": "Contact"
   },
@@ -39,7 +40,7 @@
   "about": {
     "title": "À propos de moi",
     "paragraphs": [
-      "Je suis diplômé en génie des systèmes et informatique de l'Universidad de los Andes, avec une expérience dans la construction de solutions cloud de bout en bout, aussi bien en startup qu'en environnement corporate.",
+      "Je suis diplômé en génie des systèmes et informatique de l'Universidad de los Andes — où je suis aujourd'hui le Master en Architectures des Technologies de l'Information (MATI) — avec une expérience dans la construction de solutions cloud de bout en bout, aussi bien en startup qu'en environnement corporate.",
       "La conception de systèmes est ce qui me motive : de l'architecture de plateformes d'information sur AWS à partir de zéro jusqu'aux migrations critiques de bases de données sans interruption de service. J'aime appliquer l'IA à des problèmes concrets, comme l'automatisation de l'analyse de documents financiers avec le RAG.",
       "Loin du clavier, vous me trouverez en train de découvrir de nouveaux cafés, de m'entraîner à la salle de sport ou d'apprendre des langues. J'adore les comédies musicales — j'ai pris des cours de théâtre — et, pour être honnête, la technologie est à la fois mon métier et ma passion : je suis toujours à l'affût des nouveautés."
     ],
@@ -152,10 +153,12 @@
   },
   "education": {
     "title": "Formation & Leadership",
-    "degree": "Licence en Génie des Systèmes et Informatique",
     "university": "Universidad de los Andes",
     "location": "Bogotá",
-    "period": "2020 — 2025",
+    "degrees": [
+      { "name": "Master en Architectures des Technologies de l'Information (MATI)", "period": "Août 2026 — Aujourd'hui" },
+      { "name": "Licence en Génie des Systèmes et Informatique", "period": "2020 — 2025" }
+    ],
     "items": [
       {
         "title": "Représentant étudiant",
@@ -174,14 +177,6 @@
         "links": []
       },
       {
-        "title": "Certification NVIDIA · Anomaly Detection",
-        "description": "Certificat de compétence « Applications of AI for Anomaly Detection » de NVIDIA, obtenu lors de l'AI WEEK 2026 (octobre 2026) : mise en œuvre de techniques d'IA pour détecter des comportements atypiques dans les données, lors d'un atelier proposé par NVIDIA, SoftServe, l'Universidad de los Andes et l'Escuela de Ingeniería de Antioquia.",
-        "links": [
-          { "label": "Voir le certificat", "href": "/assets/docs/certificado-nvidia-anomaly-detection.webp" },
-          { "label": "Publication LinkedIn", "href": "https://www.linkedin.com/feed/update/urn:li:activity:7511535060022452224/" }
-        ]
-      },
-      {
         "title": "Platanus Hack 26 · Bogotá",
         "description": "Hackathon de 36 heures avec plus de 100 participants de très haut niveau (août 2026). Au sein d'une équipe pluridisciplinaire, nous avons construit Moirai, un jumeau numérique de santé pour le track Simulations, chacun contribuant au développement, à l'architecture, au design et à la conception.",
         "links": [
@@ -191,6 +186,28 @@
         ]
       }
     ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Certifications vérifiables",
+    "viewCertificate": "Voir le certificat",
+    "verify": "Vérifier",
+    "credentialId": "ID de validation",
+    "linkedinPost": "Publication LinkedIn",
+    "items": {
+      "awsCloudPractitioner": {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "Octobre 2026 · valable jusqu'en octobre 2029",
+        "description": "Certification officielle d'AWS qui valide la maîtrise des concepts du cloud, des principaux services AWS, de la sécurité et de la conformité, ainsi que des modèles de tarification et de support."
+      },
+      "nvidiaAnomalyDetection": {
+        "name": "Applications of AI for Anomaly Detection",
+        "issuer": "NVIDIA · Certificate of Competency",
+        "date": "Octobre 2026",
+        "description": "Obtenu lors de l'AI WEEK 2026 : mise en œuvre de techniques d'IA pour détecter des comportements atypiques dans les données, lors d'un workshop animé par NVIDIA, SoftServe, l'Universidad de los Andes et l'Escuela de Ingeniería de Antioquia."
+      }
+    }
   },
   "gallery": {
     "title": "Moments",

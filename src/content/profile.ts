@@ -138,3 +138,31 @@ export const spokenLanguages: { code: string; levelKey: "native" | "b2" | "b1" }
   { code: "fr", levelKey: "b2" },
   { code: "de", levelKey: "b1" },
 ];
+
+export type CertificationKey = "awsCloudPractitioner" | "nvidiaAnomalyDetection";
+
+export type Certification = {
+  key: CertificationKey;
+  /** Image of the certificate itself; the card preview links to it. */
+  image: { src: string; width: number; height: number };
+  /** Issuer's public verification page. */
+  verifyUrl: string;
+  /** Shown when verification needs a code typed in (AWS). */
+  credentialId?: string;
+  linkedinPost?: string;
+};
+
+export const certifications: Certification[] = [
+  {
+    key: "awsCloudPractitioner",
+    image: { src: "/assets/docs/certificado-aws-cloud-practitioner.webp", width: 1600, height: 1237 },
+    verifyUrl: "https://aws.amazon.com/verification",
+    credentialId: "7b688d8115064e05bddaa3559f648c7c",
+  },
+  {
+    key: "nvidiaAnomalyDetection",
+    image: { src: "/assets/docs/certificado-nvidia-anomaly-detection.webp", width: 1600, height: 1318 },
+    verifyUrl: "https://learn.nvidia.com/certificates?id=J4uH4-NmSNSj3MpYtZy8Hw",
+    linkedinPost: "https://www.linkedin.com/feed/update/urn:li:activity:7511535060022452224/",
+  },
+];

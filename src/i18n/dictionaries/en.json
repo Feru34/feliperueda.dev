@@ -9,6 +9,7 @@
     "skills": "Skills",
     "projects": "Projects",
     "education": "Education",
+    "certifications": "Certifications",
     "gallery": "Moments",
     "contact": "Contact"
   },
@@ -39,7 +40,7 @@
   "about": {
     "title": "About me",
     "paragraphs": [
-      "I'm a Systems & Computer Engineering graduate from Universidad de los Andes, with experience building end-to-end cloud solutions in fast-paced startup and corporate environments.",
+      "I'm a Systems & Computer Engineering graduate from Universidad de los Andes — where I'm now pursuing the Master's in Information Technology Architectures (MATI) — with experience building end-to-end cloud solutions in fast-paced startup and corporate environments.",
       "Systems design is what drives me: from architecting information platforms from scratch on AWS to leading critical database migrations with zero downtime. I enjoy bringing AI to real problems, like automating the analysis of financial documents with RAG.",
       "Away from the keyboard you'll find me discovering new cafés, training at the gym or learning languages. I love musicals — I've taken theater classes — and, honestly, technology is both my career and my hobby: I'm always exploring what's next."
     ],
@@ -152,10 +153,12 @@
   },
   "education": {
     "title": "Education & Leadership",
-    "degree": "B.Sc. Systems & Computer Engineering",
     "university": "Universidad de los Andes",
     "location": "Bogotá",
-    "period": "2020 — 2025",
+    "degrees": [
+      { "name": "Master's in Information Technology Architectures (MATI)", "period": "Aug 2026 — Present" },
+      { "name": "B.Sc. Systems & Computer Engineering", "period": "2020 — 2025" }
+    ],
     "items": [
       {
         "title": "Student Representative",
@@ -174,14 +177,6 @@
         "links": []
       },
       {
-        "title": "NVIDIA Certification · Anomaly Detection",
-        "description": "Certificate of Competency in “Applications of AI for Anomaly Detection” from NVIDIA, earned at AI WEEK 2026 (October 2026): applied AI techniques to detect anomalous behavior in data, in a workshop hosted by NVIDIA, SoftServe, Universidad de los Andes and Escuela de Ingeniería de Antioquia.",
-        "links": [
-          { "label": "View certificate", "href": "/assets/docs/certificado-nvidia-anomaly-detection.webp" },
-          { "label": "LinkedIn post", "href": "https://www.linkedin.com/feed/update/urn:li:activity:7511535060022452224/" }
-        ]
-      },
-      {
         "title": "Platanus Hack 26 · Bogotá",
         "description": "36-hour hackathon with 100+ highly skilled participants (August 2026). In a multidisciplinary team we built Moirai, a digital health twin for the Simulations track, with everyone contributing across development, architecture, design and concept.",
         "links": [
@@ -191,6 +186,28 @@
         ]
       }
     ]
+  },
+  "certifications": {
+    "title": "Certifications",
+    "subtitle": "Verifiable credentials",
+    "viewCertificate": "View certificate",
+    "verify": "Verify",
+    "credentialId": "Validation ID",
+    "linkedinPost": "LinkedIn post",
+    "items": {
+      "awsCloudPractitioner": {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "October 2026 · valid through October 2029",
+        "description": "Official AWS certification validating knowledge of cloud concepts, core AWS services, security and compliance, and pricing and support models."
+      },
+      "nvidiaAnomalyDetection": {
+        "name": "Applications of AI for Anomaly Detection",
+        "issuer": "NVIDIA · Certificate of Competency",
+        "date": "October 2026",
+        "description": "Earned at AI WEEK 2026: applied AI techniques to detect anomalous behavior in data, in a workshop hosted by NVIDIA, SoftServe, Universidad de los Andes and Escuela de Ingeniería de Antioquia."
+      }
+    }
   },
   "gallery": {
     "title": "Moments",

@@ -9,6 +9,7 @@
     "skills": "Kenntnisse",
     "projects": "Projekte",
     "education": "Ausbildung",
+    "certifications": "Zertifikate",
     "gallery": "Momente",
     "contact": "Kontakt"
   },
@@ -39,7 +40,7 @@
   "about": {
     "title": "Über mich",
     "paragraphs": [
-      "Ich bin Absolvent der System- und Computertechnik an der Universidad de los Andes und habe Erfahrung im Aufbau von End-to-End-Cloud-Lösungen in schnelllebigen Startup- und Unternehmensumgebungen.",
+      "Ich bin Absolvent der System- und Computertechnik an der Universidad de los Andes, wo ich derzeit den Master in IT-Architekturen (MATI) absolviere, und habe Erfahrung im Aufbau von End-to-End-Cloud-Lösungen in schnelllebigen Startup- und Unternehmensumgebungen.",
       "Systemdesign ist mein Antrieb: vom Aufbau von Informationsplattformen auf AWS von Grund auf bis hin zu kritischen Datenbankmigrationen ohne Ausfallzeiten. Ich bringe KI gern in reale Probleme ein, etwa bei der automatisierten Analyse von Finanzdokumenten mit RAG.",
       "Abseits der Tastatur findet man mich beim Entdecken neuer Cafés, im Fitnessstudio oder beim Sprachenlernen. Ich liebe Musicals — ich habe Schauspielunterricht genommen — und ehrlich gesagt ist Technologie für mich Beruf und Hobby zugleich: Ich bin immer am Puls des Neuesten."
     ],
@@ -152,10 +153,12 @@
   },
   "education": {
     "title": "Ausbildung & Engagement",
-    "degree": "B.Sc. System- und Computertechnik",
     "university": "Universidad de los Andes",
     "location": "Bogotá",
-    "period": "2020 — 2025",
+    "degrees": [
+      { "name": "Master in IT-Architekturen (MATI)", "period": "Aug. 2026 — Heute" },
+      { "name": "B.Sc. System- und Computertechnik", "period": "2020 — 2025" }
+    ],
     "items": [
       {
         "title": "Studierendenvertreter",
@@ -174,14 +177,6 @@
         "links": []
       },
       {
-        "title": "NVIDIA-Zertifizierung · Anomaly Detection",
-        "description": "Certificate of Competency in „Applications of AI for Anomaly Detection“ von NVIDIA, erworben auf der AI WEEK 2026 (Oktober 2026): Anwendung von KI-Methoden zur Erkennung auffälliger Muster in Daten, in einem Workshop von NVIDIA, SoftServe, der Universidad de los Andes und der Escuela de Ingeniería de Antioquia.",
-        "links": [
-          { "label": "Zertifikat ansehen", "href": "/assets/docs/certificado-nvidia-anomaly-detection.webp" },
-          { "label": "LinkedIn-Beitrag", "href": "https://www.linkedin.com/feed/update/urn:li:activity:7511535060022452224/" }
-        ]
-      },
-      {
         "title": "Platanus Hack 26 · Bogotá",
         "description": "36-Stunden-Hackathon mit über 100 hochqualifizierten Teilnehmenden (August 2026). In einem interdisziplinären Team bauten wir Moirai, einen digitalen Gesundheitszwilling für den Track Simulations — alle trugen zu Entwicklung, Architektur, Design und Konzeption bei.",
         "links": [
@@ -191,6 +186,28 @@
         ]
       }
     ]
+  },
+  "certifications": {
+    "title": "Zertifizierungen",
+    "subtitle": "Überprüfbare Nachweise",
+    "viewCertificate": "Zertifikat ansehen",
+    "verify": "Überprüfen",
+    "credentialId": "Validierungs-ID",
+    "linkedinPost": "LinkedIn-Beitrag",
+    "items": {
+      "awsCloudPractitioner": {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "Oktober 2026 · gültig bis Oktober 2029",
+        "description": "Offizielle AWS-Zertifizierung, die Kenntnisse in Cloud-Konzepten, den zentralen AWS-Services, Sicherheit und Compliance sowie Preis- und Supportmodellen bestätigt."
+      },
+      "nvidiaAnomalyDetection": {
+        "name": "Applications of AI for Anomaly Detection",
+        "issuer": "NVIDIA · Certificate of Competency",
+        "date": "Oktober 2026",
+        "description": "Erworben auf der AI WEEK 2026: Anwendung von KI-Methoden zur Erkennung von Anomalien in Daten, in einem Workshop von NVIDIA, SoftServe, der Universidad de los Andes und der Escuela de Ingeniería de Antioquia."
+      }
+    }
   },
   "gallery": {
     "title": "Momente",

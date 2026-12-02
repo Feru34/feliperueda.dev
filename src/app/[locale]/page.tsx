@@ -10,6 +10,7 @@ import { Experience } from "@/components/sections/experience";
 import { Skills } from "@/components/sections/skills";
 import { Projects } from "@/components/sections/projects";
 import { Education } from "@/components/sections/education";
+import { Certifications } from "@/components/sections/certifications";
 import { Gallery } from "@/components/sections/gallery";
 import { Contact } from "@/components/sections/contact";
 
@@ -32,6 +33,7 @@ export default async function HomePage({ params }: PageProps) {
         <Skills dict={dict.skills} />
         <Projects dict={dict.projects} />
         <Education dict={dict.education} />
+        <Certifications dict={dict.certifications} />
         <Gallery dict={dict.gallery} a11y={dict.a11y} galleries={galleries} />
         <Contact dict={dict.contact} />
       </main>
