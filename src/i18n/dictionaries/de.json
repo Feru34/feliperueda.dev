@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Felipe Rueda Rivera — Product Engineer · Cloud & Backend",
+    "title": "Felipe Rueda Rivera — Backend Engineer · Cloud & AWS",
     "description": "Cloud-nativer Softwareentwickler mit Fokus auf Entwurf, Migration und Absicherung skalierbarer Architekturen auf AWS. Backend, Microservices und KI-Lösungen (RAG)."
   },
   "nav": {
@@ -27,7 +27,7 @@
   "hero": {
     "badge": "Offen für Hybrid- oder Remote-Arbeit",
     "greeting": "Hallo, ich bin",
-    "role": "Product Engineer · Cloud & Backend",
+    "role": "Backend Engineer · Cloud & AWS",
     "rotatingWords": ["Ich entwerfe", "Ich migriere", "Ich sichere", "Ich skaliere"],
     "rotatingSuffix": "Cloud-Architekturen",
     "summary": "Ich entwerfe, migriere und sichere skalierbare Architekturen auf AWS. Mein Schwerpunkt liegt auf Backend-Entwicklung, komplexen Datenbankmigrationen, resilienten Microservices und der Integration von KI-Lösungen — wie RAG — zur Automatisierung komplexer Datenanalysen.",
@@ -52,11 +52,21 @@
     "subtitle": "Beruflicher Werdegang",
     "present": "Heute",
     "items": {
+      "global66": {
+        "role": "Backend Engineer",
+        "company": "Global66",
+        "location": "Bogotá, Kolumbien",
+        "period": "Dez. 2026 — Heute",
+        "highlights": [
+          "Entwurf und Betrieb von Cloud-Architekturen auf AWS für Global66, die Digitalbank für internationale Zahlungen und Überweisungen.",
+          "Entwicklung von Backend-Services mit Java und Spring Boot."
+        ]
+      },
       "uniandesRag": {
         "role": "LLM-Anwendungsentwickler",
         "company": "Universidad de los Andes",
         "location": "Akademisches Vizerektorat · Bogotá (remote, Teilzeit)",
-        "period": "Mai 2026 — Heute",
+        "period": "Mai 2026 — Nov. 2026",
         "highlights": [
           "Integration generativer KI in die institutionellen Systeme über Platypus, die Projektplattform der Universität — in direkter Zusammenarbeit mit der Fakultät für Ingenieurwesen und dem Team für Digitale Transformation.",
           "Konzeption und Bereitstellung von RAG-Architekturen (Retrieval-Augmented Generation), die die Erstellung und Analyse von Ausschreibungen für akademische Projekte automatisieren.",
@@ -68,12 +78,12 @@
         "role": "Product Engineer",
         "company": "Finidian",
         "location": "Madrid, Spanien (remote)",
-        "period": "Jan. 2026 — Heute",
+        "period": "Jan. 2026 — Nov. 2026",
         "highlights": [
-          "Leite die End-to-End-Entwicklung der zentralen Proptech-Plattform von Finidian, die den Hypothekenprozess vereinfacht — von der Produktdefinition und Priorisierung bis zur technischen Umsetzung in Produktion.",
+          "Leitete die End-to-End-Entwicklung der zentralen Proptech-Plattform von Finidian, die den Hypothekenprozess vereinfacht — von der Produktdefinition und Priorisierung bis zur technischen Umsetzung in Produktion.",
           "Leitete eine kritische Datenbankmigration von MongoDB zu PostgreSQL — mit gesicherter Datenintegrität, minimaler Ausfallzeit und optimierter Abfrageleistung für skalierbare Backend-Prozesse.",
-          "Entwerfe und betreibe skalierbare Cloud-Infrastruktur auf AWS für hochverfügbare Microservices und schnelle Produktiterationen.",
-          "Arbeite in einem agilen Remote-Team an schlankeren Deployment-Prozessen und einer besseren Gesamtarchitektur."
+          "Entwarf und betrieb skalierbare Cloud-Infrastruktur auf AWS für hochverfügbare Microservices und schnelle Produktiterationen.",
+          "Arbeitete in einem agilen Remote-Team an schlankeren Deployment-Prozessen und einer besseren Gesamtarchitektur."
         ]
       },
       "managementSolutions": {

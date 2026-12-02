@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Felipe Rueda Rivera — Ingénieur Produit · Cloud & Backend",
+    "title": "Felipe Rueda Rivera — Ingénieur Backend · Cloud & AWS",
     "description": "Ingénieur logiciel cloud-native spécialisé dans la conception, la migration et la sécurisation d'architectures évolutives sur AWS. Backend, microservices et solutions d'IA (RAG)."
   },
   "nav": {
@@ -27,7 +27,7 @@
   "hero": {
     "badge": "Ouvert au travail hybride ou à distance",
     "greeting": "Bonjour, je suis",
-    "role": "Ingénieur Produit · Cloud & Backend",
+    "role": "Ingénieur Backend · Cloud & AWS",
     "rotatingWords": ["Je conçois", "Je migre", "Je sécurise", "Je fais évoluer"],
     "rotatingSuffix": "des architectures cloud",
     "summary": "Je conçois, migre et sécurise des architectures évolutives sur AWS. Je me spécialise dans le développement backend, les migrations complexes de bases de données, les microservices résilients et l'intégration de solutions d'IA — comme le RAG — pour automatiser l'analyse de données complexes.",
@@ -52,11 +52,21 @@
     "subtitle": "Parcours professionnel",
     "present": "Aujourd'hui",
     "items": {
+      "global66": {
+        "role": "Backend Engineer",
+        "company": "Global66",
+        "location": "Bogotá, Colombie",
+        "period": "Déc. 2026 — Aujourd'hui",
+        "highlights": [
+          "Conception et gestion d'architectures cloud sur AWS pour Global66, la banque numérique des paiements et transferts internationaux.",
+          "Développement de services backend avec Java et Spring Boot."
+        ]
+      },
       "uniandesRag": {
         "role": "Développeur d'applications LLM",
         "company": "Universidad de los Andes",
         "location": "Vice-rectorat académique · Bogotá (à distance, temps partiel)",
-        "period": "Mai 2026 — Aujourd'hui",
+        "period": "Mai 2026 — Nov. 2026",
         "highlights": [
           "Intégration de l'IA générative aux systèmes institutionnels via Platypus, la plateforme de projets de l'université, en collaboration directe avec la Faculté d'ingénierie et l'équipe de Transformation numérique.",
           "Conception et déploiement d'architectures RAG (Retrieval-Augmented Generation) qui automatisent la création et l'analyse des appels à projets académiques.",
@@ -68,12 +78,12 @@
         "role": "Ingénieur Produit",
         "company": "Finidian",
         "location": "Madrid, Espagne (à distance)",
-        "period": "Janv. 2026 — Aujourd'hui",
+        "period": "Janv. 2026 — Nov. 2026",
         "highlights": [
-          "Je pilote de bout en bout le développement de la plateforme Proptech phare de Finidian, conçue pour simplifier le parcours hypothécaire : de la définition et la priorisation du produit jusqu'à son implémentation technique en production.",
+          "J'ai piloté de bout en bout le développement de la plateforme Proptech phare de Finidian, conçue pour simplifier le parcours hypothécaire : de la définition et la priorisation du produit jusqu'à son implémentation technique en production.",
           "Piloté une migration critique de base de données de MongoDB vers PostgreSQL, en garantissant l'intégrité des données, en minimisant les interruptions et en optimisant les performances des requêtes.",
-          "Conçois et maintiens une infrastructure cloud évolutive sur AWS, au service de microservices à haute disponibilité pour des itérations produit rapides.",
-          "Collabore dans un environnement agile et à distance pour fluidifier les déploiements et améliorer l'architecture globale du système."
+          "Conçu et maintenu une infrastructure cloud évolutive sur AWS, au service de microservices à haute disponibilité pour des itérations produit rapides.",
+          "Collaboré dans un environnement agile et à distance pour fluidifier les déploiements et améliorer l'architecture globale du système."
         ]
       },
       "managementSolutions": {

@@ -57,6 +57,7 @@ export const skillGroups: { key: SkillGroupKey; items: string[] }[] = [
 ];
 
 export type ExperienceKey =
+  | "global66"
   | "uniandesRag"
   | "finidian"
   | "managementSolutions"
@@ -73,6 +74,12 @@ export type ExperienceEntry = {
 };
 
 export const experience: ExperienceEntry[] = [
+  {
+    key: "global66",
+    company: "Global66",
+    tech: ["AWS", "Java", "Spring Boot"],
+    url: "https://www.global66.com",
+  },
   {
     key: "uniandesRag",
     company: "Universidad de los Andes",
