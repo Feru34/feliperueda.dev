@@ -9,7 +9,7 @@ export const profile = {
   firstName: "Felipe",
   email: "feliperuedarivera10@gmail.com",
   location: "Bogotá, Colombia",
-  photo: "/assets/images/profile/foto-perfil-2026.jpg",
+  photo: "/assets/images/profile/foto-perfil-2026-12.jpg",
   links: {
     linkedin: "https://www.linkedin.com/in/feliperuedarivera",
     github: "https://github.com/Feru34",
